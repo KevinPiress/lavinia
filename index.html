@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Você ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Céu estrelado de fundo -->
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+        
+        <!-- Lua -->
+        <div class="moon"></div>
+        
+        <!-- Corações flutuantes -->
+        <div class="hearts">
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+        </div>
+        
+        <!-- Conteúdo principal -->
+        <div class="main-content">
+            <div class="message-box">
+                <h1 class="title">Para Você</h1>
+                <p class="subtitle">Uma pequena surpresa especial</p>
+                
+                <div class="message">
+                    <p class="message-text">
+                        Minha querida,<br><br>
+                        Este momento é perfeito - estar aqui ao seu lado, vendo seu sorriso, 
+                        sentindo sua presença que ilumina tudo ao redor. Meu coração está 
+                        cheio de alegria por ter você aqui comigo! 💓<br><br>
+                        Criei este pequeno site para te mostrar o quanto você é especial para mim. 
+                        Cada estrela no céu brilha como seus olhos, cada coração que flutua 
+                        é um pedaço do meu coração que pulsa por você.<br><br>
+                        Estar com você agora é como viver em um sonho lindo. Sua risada é música 
+                        para meus ouvidos, seu sorriso é o sol que aquece minha alma. 
+                        Você transforma cada momento comum em algo extraordinário, 
+                        cada segundo ao seu lado é uma lembrança que guardarei para sempre. 
+                        Você é a pessoa mais incrível que eu conheci e ter você aqui comigo 
+                        é o maior presente que a vida poderia me dar.<br><br>
+                        <span class="signature">Com todo meu amor, aqui e agora ❤️</span>
+                    </p>
+                </div>
+                
+                <button class="love-button" onclick="showSurprise()">
+                    <span>Clique aqui para uma surpresa</span>
+                    <div class="button-heart">💕</div>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Modal de surpresa -->
+        <div class="surprise-modal" id="surpriseModal">
+            <div class="modal-content">
+                <span class="close" onclick="closeSurprise()">&times;</span>
+                <h2>💖 Surpresa! 💖</h2>
+                <p>Este momento é perfeito porque estou com você!<br>
+                Você é a razão da minha felicidade! 💕</p>
+                <div class="fireworks">
+                    <div class="firework"></div>
+                    <div class="firework"></div>
+                    <div class="firework"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Partículas flutuantes -->
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
